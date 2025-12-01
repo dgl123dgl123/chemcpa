@@ -1,0 +1,6 @@
+# Generic wandb configuration
+# Users should customize these values for their own use
+entity: 1377107973-
+project: ai-cell
+local_wandb_dir: ./wandb_logs
+tags: [] 
